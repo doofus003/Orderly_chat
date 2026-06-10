@@ -1,0 +1,24 @@
+# Virtual environment
+v_food/
+.venv/
+venv/
+env/
+ENV/
+
+# Data files (raw & engineered CSVs)
+data/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
